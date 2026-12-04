@@ -38,6 +38,7 @@
  * Wird ein Rezept umbenannt, gehört diese Zeile mit umbenannt.
  */
 var RECIPES = {
+  "crispy-korean-tofu"                    : { order: 43, video: "" },  // Crispy Korean Tofu
   "mango-choc-sorbet"                     : { order: 42, video: "" },  // Mango Choc Sorbet
   "crunchy-chicken-burger"                : { order: 41, video: "" },  // Crunchy Chicken Burger
   "creamy-broccoli-salmon-pasta"          : { order: 40, video: "" },  // Creamy Broccoli Salmon Pasta

@@ -346,7 +346,8 @@ var KRIMI_CASES = [
       "dragon-fruit-smoothie",
       "peanut-spicy-udon",
       "dragonfruit-mango-sorbet",
-      "korean-popcorn-chicken"
+      "korean-popcorn-chicken",
+      "crispy-korean-tofu"
     ],
     "en": {
       "title": "Radio Silence on Ares",
