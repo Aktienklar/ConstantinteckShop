@@ -46,6 +46,548 @@ var KRIMI_SITE = {
 
 var KRIMI_CASES = [
   {
+    "id": "silent-night-at-palais-ebenhoch",
+    "players": "5–7",
+    "hours": 3,
+    "difficulty": "tricky",
+    "price": 8.99,
+    "image": "assets/img/krimi/silent-night-at-palais-ebenhoch.jpg",
+    "moods": [
+      "glamorous"
+    ],
+    "occasions": [
+      "christmas",
+      "office-christmas",
+      "new-years-eve",
+      "birthday",
+      "team-event"
+    ],
+    "menu": {
+      "starter": "baba-ganoush",
+      "main": "creamy-baked-salmon-spinach-pasta",
+      "dessert": "fudgy-chocolate-raspberry-banana-bread"
+    },
+    "recipes": [
+      "creamy-baked-salmon-spinach-pasta"
+    ],
+    "en": {
+      "title": "Silent Night at Palais Ebenhoch",
+      "genre": "Historical",
+      "setting": "A Viennese Christmas soirée, 1961",
+      "path": "/en/mysteries/silent-night-at-palais-ebenhoch",
+      "teaser": "Vienna, two days before Christmas 1961: the Ebenhoch jewelry house invites guests in tuxedos and evening gowns to its soirée. By candlelight a soprano sings \"Silent Night.\" Later that evening the old Councillor goes into his study and never comes out.",
+      "roles": [
+        {
+          "name": "Viktoria Ebenhoch",
+          "role": "Head of the Ebenhoch jewelry house, hostess",
+          "text": "Since the death of her husband Max in 1956, Viktoria has run the Ebenhoch jewelry house and the household of her father-in-law, Albrecht. She keeps guests, staff and composure in order with the same calm hand. Tonight she accompanies the carols herself at the grand piano."
+        },
+        {
+          "name": "Lotte Brandl",
+          "role": "Society photographer",
+          "text": "Lotte photographs balls, premieres and soirées; she is invited in the name of the Vienna Picture Weekly. She carries two cameras, wears flat shoes with her evening gown and never forgets a face."
+        },
+        {
+          "name": "Ferdinand Ebenhoch",
+          "role": "Goldsmith and designer, Viktoria's son",
+          "text": "Ferdinand is Albrecht's only grandson and has worked in the house's workshop for five years. He set the Ebenhoch Star himself, finishing it on Thursday night. He would rather talk about stones than about himself."
+        },
+        {
+          "name": "Dr. Leopold Kranz",
+          "role": "Notary to the Ebenhoch family",
+          "text": "Kranz has been the Ebenhochs' notary since 1931, and with Viktoria he is a trustee of the Ebenhoch Family Foundation. He drew up Albrecht's wills and knows every signature in the house."
+        },
+        {
+          "name": "Helene Marschall",
+          "role": "Soprano",
+          "text": "Helene has sung for three seasons at a major Vienna opera house; since 1958 she has been a scholarship holder of the Ebenhoch Family Foundation. Tonight she sings three Christmas carols by candlelight, “Silent Night” last."
+        },
+        {
+          "name": "Rudolf Pichler",
+          "role": "Master of the goldsmiths' workshop",
+          "text": "Pichler has been with the house since 1921 and runs the goldsmiths' workshop in the courtyard wing. He taught Ferdinand the trade. Tonight he is wearing his only tuxedo."
+        },
+        {
+          "name": "Konrad Weyrich",
+          "role": "Diamond dealer from Antwerp",
+          "text": "Weyrich is Vienna-born and has dealt in diamonds in Antwerp since the war. The 24 stones of the Ebenhoch Star came from him. He travels with a carat scale in his luggage."
+        }
+      ]
+    },
+    "de": {
+      "title": "Stille Nacht im Palais Ebenhoch",
+      "genre": "Historisch",
+      "setting": "Weihnachtssoirée in Wien, 1961",
+      "path": "/krimis/stille-nacht-im-palais-ebenhoch"
+    }
+  },
+  {
+    "id": "the-last-sleigh-ride",
+    "players": "6–10",
+    "hours": 3,
+    "difficulty": "medium",
+    "price": 8.99,
+    "image": "assets/img/krimi/the-last-sleigh-ride.jpg",
+    "moods": [
+      "cosy"
+    ],
+    "occasions": [
+      "christmas",
+      "office-christmas",
+      "team-event"
+    ],
+    "seasonal": [
+      11,
+      12
+    ],
+    "menu": {
+      "starter": "strawberry-smoothie",
+      "main": "cheesy-roasted-chicken-wrap",
+      "dessert": "fudgy-chocolate-raspberry-banana-bread"
+    },
+    "recipes": [
+      "strawberry-smoothie",
+      "cheesy-roasted-chicken-wrap",
+      "fudgy-chocolate-raspberry-banana-bread"
+    ],
+    "en": {
+      "title": "The Last Sleigh Ride",
+      "genre": "Historical",
+      "setting": "The Christmas village at the North Pole",
+      "path": "/en/mysteries/the-last-sleigh-ride-2",
+      "season": {
+        "eyebrow": "Hosting Christmas?",
+        "title": "Turn dinner into a murder mystery",
+        "short": "Make it a murder mystery",
+        "button": "See the Christmas case",
+        "gift": "Instant download – perfect last-minute gift"
+      },
+      "teaser": "Christmas Eve at the North Pole: the old Santa was due to ride out one last time tonight. But on the trial run the sleigh sticks fast at the bend above the ravine, and the one in the driver's box was his young successor. How it came to this, you work out at the table.",
+      "roles": [
+        {
+          "name": "Agnes",
+          "role": "Speaker of the Village Council",
+          "text": "Agnes heads the village council and pushed through, in the spring, that Santa steps down. She is Konrad's older sister. Tonight she has called everyone into the council hall: No sleigh goes out until it's clear who was at the latch."
+        },
+        {
+          "name": "Gustav",
+          "role": "Sleigh Smith",
+          "text": "Gustav built the sleigh and in October set the rail with the five notches under the seat. Since this afternoon half the village has been saying his rail killed the boy. He took out the latch, and he was the first to say that it has been filed."
+        },
+        {
+          "name": "Marthe",
+          "role": "Tailor",
+          "text": "Marthe keeps the village's measuring book and has sewn the old man's coats for twenty years. After the holiday she was to alter the coat of office for Linus."
+        },
+        {
+          "name": "Konrad",
+          "role": "Postmaster, formerly co-driver",
+          "text": "Konrad sat beside Santa as co-driver for twenty winters. In the accident last winter the runner crushed his knee; since summer he has been driving the post again. Last night he drove the post to Harbor Station."
+        },
+        {
+          "name": "Piet",
+          "role": "Stable Boy",
+          "text": "Piet oils and cleans the sleigh and sets the seat for the next day's driver every evening. Since summer he has ridden along with Konrad on the post run. He admired Linus."
+        },
+        {
+          "name": "Thea",
+          "role": "Santa's Wife",
+          "text": "Thea has lived for her husband's office for forty years. Tomorrow she wants to move with him to the house at the harbor. This afternoon she laid out the dead man in the chapel."
+        },
+        {
+          "name": "Wilma",
+          "role": "Master of the Toy Workshop",
+          "text": "Wilma runs the Toy Workshop behind the hall and keeps the fine bench with the fine vise and the fine tools."
+        },
+        {
+          "name": "Santa",
+          "role": "Has worn the coat for 41 winters",
+          "text": "Strikingly tall and heavy, revered in the village. Tonight he was to drive out for the last time; tomorrow morning he was to hand the coat to Linus, whom he had proposed himself and trained for a year. He is said to have slept through the trial run at four."
+        },
+        {
+          "name": "Emil",
+          "role": "Scribe of the Wish Letters",
+          "text": "Emil answers the children's letters in Santa's name and keeps the council book."
+        },
+        {
+          "name": "Ylva",
+          "role": "Stable Mistress",
+          "text": "Ylva keeps the village's eight reindeer. Linus wanted to drive with four from now on. She was at the run for the trial today and the first one down at the bend."
+        }
+      ]
+    },
+    "de": {
+      "title": "Die letzte Bescherung",
+      "genre": "Historisch",
+      "setting": "Im Weihnachtsdorf am Nordpol",
+      "path": "/krimis/die-letzte-bescherung-2"
+    }
+  },
+  {
+    "id": "the-silent-nutcracker",
+    "players": "6–8",
+    "hours": 3,
+    "difficulty": "medium",
+    "price": 8.99,
+    "image": "assets/img/krimi/the-silent-nutcracker.jpg",
+    "moods": [
+      "cosy"
+    ],
+    "occasions": [
+      "christmas",
+      "office-christmas"
+    ],
+    "menu": {
+      "starter": "thick-raspberry-chia-pudding",
+      "main": "creamy-hokkaido-pumpkin-pasta",
+      "dessert": "fluffy-cinnamon-rolls"
+    },
+    "recipes": [
+      "fluffy-cinnamon-rolls",
+      "thick-raspberry-chia-pudding"
+    ],
+    "en": {
+      "title": "The Silent Nutcracker",
+      "genre": "Historical",
+      "setting": "Christmas Eve in the Ore Mountains, 1872",
+      "path": "/en/mysteries/the-silent-nutcracker",
+      "teaser": "Tannenbrück in the Ore Mountains, Christmas Eve 1872: the Wendler family and their guests sit down to the Neunerlei while snow falls outside. After supper the master of the house walks over to his workshop and does not come back. Until morning, no one from outside reaches the house.",
+      "roles": [
+        {
+          "name": "Henriette Wendler",
+          "role": "Lady of the house, Ottokar's wife, hostess",
+          "text": "Henriette has run the Wendler house for over thirty years and knows every family in the village by name. She holds to every custom, from the Neunerlei, the nine-dish Christmas Eve supper of the Ore Mountains, to the little bell at half past nine. She never lets her worries show."
+        },
+        {
+          "name": "Ida Beyer",
+          "role": "Housekeeper",
+          "text": "Ida has served in the Wendler house since 1850 and knows every corner of it. She cooked the Neunerlei, carries the keys at her belt and locks up every evening. She says little and sees everything."
+        },
+        {
+          "name": "Marie Fiedler",
+          "role": "Figure painter at the manufactory",
+          "text": "Marie paints faces, uniforms and crowns on the nutcrackers in the manufactory's painting room. She spends Christmas Eve with the Wendlers because her mother is ill and the road to her is buried in snow. She is skilled, shy and helps wherever she can."
+        },
+        {
+          "name": "Emil Haubold",
+          "role": "Head carver and master carver of the manufactory",
+          "text": "Emil has carved for the manufactory for over forty years, and the home workers all over the village turn and carve to his patterns. He lives in the small master carver's cottage behind the workshop. He thinks nothing of machines, and he tells everyone so."
+        },
+        {
+          "name": "Julius Lindner",
+          "role": "Chief clerk of the toy factory Brandt Brothers in Nuremberg",
+          "text": "Julius has been a guest in the Wendler house since yesterday. He says he has come to buy nutcrackers for Brandt Brothers, a toy factory in Nuremberg. He is polite, well dressed and always a step ahead; the mountains feel strange to him, but he does not let it show."
+        },
+        {
+          "name": "Gotthold Uhlig",
+          "role": "Pastor of Tannenbrück, old friend of the house",
+          "text": "Pastor Uhlig baptized Paul and married Paul and Lene; for years he has eaten at the Wendlers' on Christmas Eve after Vespers. He is kindly, a little vain about his sermons, and quick to doze after a good meal."
+        },
+        {
+          "name": "Lene Wendler",
+          "role": "Daughter-in-law, Paul's wife",
+          "text": "Lene is the daughter of a turner from Tannenbrück and has been married to Paul for three years. She plays the piano beautifully, is lively and warm, and is sometimes too loud for the quiet house."
+        },
+        {
+          "name": "Paul Wendler",
+          "role": "Son, workshop manager",
+          "text": "Paul runs the workshop under his father and reads every magazine on steam engines, factories and railways. He is ambitious, impatient, and often quicker with his mouth than with his thinking. He is more attached to his mother than he admits."
+        }
+      ]
+    },
+    "de": {
+      "title": "Der Nussknacker schweigt",
+      "genre": "Historisch",
+      "setting": "Heiligabend im Erzgebirge, 1872",
+      "path": "/krimis/der-nussknacker-schweigt"
+    }
+  },
+  {
+    "id": "deadly-winter-smoke",
+    "players": "11–13",
+    "hours": 3,
+    "difficulty": "tricky",
+    "price": 8.99,
+    "image": "assets/img/krimi/deadly-winter-smoke.jpg",
+    "moods": [
+      "cosy"
+    ],
+    "occasions": [
+      "office-christmas",
+      "new-years-eve",
+      "birthday",
+      "team-event"
+    ],
+    "menu": {
+      "starter": "baba-ganoush",
+      "main": "steak-loaded-sweet-potato",
+      "dessert": "chocolate-banana-ice-cream"
+    },
+    "recipes": [
+      "steak-loaded-sweet-potato"
+    ],
+    "en": {
+      "title": "Deadly Winter Smoke",
+      "genre": "Country-house classic",
+      "setting": "A goose dinner in snowbound Upper Austria",
+      "path": "/en/mysteries/thick-air-in-upper-austria",
+      "teaser": "Florian Hinterleitner invites \"all of Kienreith\" to a goose dinner. Afterward his father lies dead in the main house, the road is drifted shut, and everyone says: accident. Who in this village really believes that?",
+      "roles": [
+        {
+          "name": "Florian Hinterleitner",
+          "role": "The host, the dead man's son",
+          "text": "Florian has run his father's sawmill for twenty-five years and lives in the old cottage, fifteen meters from the main house. In 2027 he wants to run for mayor on his own slate; tonight's goose dinner is the kickoff, and he has invited \"all of Kienreith.\""
+        },
+        {
+          "name": "Leo Brandstätter",
+          "role": "Foreman at the sawmill",
+          "text": "Leo has been at the mill for thirty years, the last fifteen as foreman. He knows every saw, every winch and every man at the mill. With the sale to Timber Union, everyone says, he's out of a job."
+        },
+        {
+          "name": "Hans Eder",
+          "role": "Hunter and farmer",
+          "text": "Hans is a hunter, a farmer, and the man the village calls when a tree is down across the road. He has a tractor with a plow blade and, once it's dark, a headlamp on his forehead. He doesn't say much, but what he's seen, he tells exactly."
+        },
+        {
+          "name": "Moni Gruber",
+          "role": "Manager of the Kienreith bank branch",
+          "text": "Moni runs the small bank branch in Kienreith, and almost everyone in town has sat at her desk at one time or another. She is friendly and correct, knows who owes how much, and never says it."
+        },
+        {
+          "name": "Sepp Haider",
+          "role": "Farmer, the dead man's neighbor",
+          "text": "Sepp has the farm right next to the Hinterleitners and has been in a lawsuit with Alois over a boundary stone for three years. He's loud, warmhearted and can't keep himself from saying what he thinks. Today a cow is calving at home."
+        },
+        {
+          "name": "Rosi Hinterleitner",
+          "role": "The dead man's daughter, from Linz",
+          "text": "Rosi is Florian's older sister and has lived in Linz for thirty years. Her father Alois disinherited her back then and never looked at her again. Today she is back in Kienreith for the first time, because Florian invited her."
+        },
+        {
+          "name": "Gerti Hofer",
+          "role": "Mayor of Kienreith",
+          "text": "Gerti has been mayor for twelve years and knows every manhole cover in the village. Florian plans to run against her in 2027; that she comes to his campaign kickoff anyway strikes some people as brave and others as suspicious."
+        },
+        {
+          "name": "Resi Kapplmüller",
+          "role": "The dead man's former housekeeper",
+          "text": "Resi cleaned and cooked for Alois for twenty years, for pocket money. A week ago he threw her out over a spoon that was supposedly missing. Today she's helping Florian because she doesn't know what to do with herself."
+        },
+        {
+          "name": "Waltraud Leitner",
+          "role": "Mail carrier",
+          "text": "Waltraud has delivered the mail in Kienreith for thirty years. She knows who gets bills and who gets love letters, and she passes it on with great pleasure, no names, of course, as she says."
+        },
+        {
+          "name": "Nora Lindner",
+          "role": "Florian's girlfriend, a teacher",
+          "text": "Nora is a teacher from Linz and has been with Florian for a year; since the summer she has taught at the elementary school in the village. In town she's still \"the new one,\" and Alois called her \"Miss College.\""
+        },
+        {
+          "name": "Hubsi Mayrhofer",
+          "role": "Innkeeper, cooking the goose tonight",
+          "text": "Hubsi runs the Mayrhofer Inn on the church square, in a building that belongs to Alois. Tonight he cooks the goose for everyone at Florian's and spends more time in the kitchen than at the table."
+        },
+        {
+          "name": "Kurti Pichler",
+          "role": "Florian's campaign helper",
+          "text": "Kurti used to work at the mill until a cable winch took two fingers of his right hand in 2019. Since then he gets by and helps Florian with the campaign, with posters, beer crates and a big mouth."
+        },
+        {
+          "name": "Dr. Elisabeth Wallner",
+          "role": "The village doctor",
+          "text": "Dr. Wallner has been the doctor of Kienreith for eleven years, and her practice is in a house that belongs to Alois. She comes to every party and leaves first, because tomorrow someone will be sick again."
+        }
+      ]
+    },
+    "de": {
+      "title": "Tödlicher Winterrauch",
+      "genre": "Landhaus-Klassik",
+      "setting": "Gansessen im verschneiten Mühlviertel",
+      "path": "/krimis/dicke-luft-im-muehlviertel"
+    }
+  },
+  {
+    "id": "a-rose-for-the-spree",
+    "players": "8–12",
+    "hours": 3,
+    "difficulty": "tricky",
+    "price": 8.99,
+    "image": "assets/img/krimi/a-rose-for-the-spree.jpg",
+    "moods": [
+      "glamorous"
+    ],
+    "occasions": [
+      "new-years-eve"
+    ],
+    "menu": {
+      "starter": "strawberry-passion-fruit-smoothie",
+      "main": "creamy-onion-pasta",
+      "dessert": "mango-raspberry-sorbet"
+    },
+    "recipes": [
+      "creamy-onion-pasta",
+      "mango-raspberry-sorbet"
+    ],
+    "en": {
+      "title": "A Rose for the Spree",
+      "genre": "Historical",
+      "setting": "A Berlin ballroom on New Year's Eve, 1925",
+      "path": "/en/mysteries/a-rose-for-the-spree",
+      "teaser": "New Year's Eve 1925 in Berlin: at midnight Viola Brandt sings the first song of the year, then walks down to the Spree with a white rose. She doesn't come back. Nearly everyone at the table had a fight with her tonight.",
+      "roles": [
+        {
+          "name": "Konrad Liebig",
+          "role": "Proprietor of the Eisvogel Ballroom",
+          "text": "Konrad opened the Eisvogel in 1919 and wears the captain's cap that supposedly dates from his days at sea. Viola Brandt is the reason his hall is full every night. Tonight he has asked everyone to his table."
+        },
+        {
+          "name": "Alma Fiedler",
+          "role": "Viola's agent",
+          "text": "Alma pulled Viola out of a cellar joint six years ago and made her big; every line that ever ran about Viola in the papers crossed her desk. Tonight Viola told her she's moving to a major agency."
+        },
+        {
+          "name": "Paul Gerlach",
+          "role": "Viola's chauffeur",
+          "text": "Paul drives Viola's green limousine, has for three years, and knows the car better than he knows himself. At half past ten tonight Viola fired him. By tomorrow morning he's supposed to be out of her service."
+        },
+        {
+          "name": "Ede Grabowski",
+          "role": "Cab driver at the cab stand in front of the Eisvogel",
+          "text": "Every New Year's Eve Ede stands with his horse cab in front of the Eisvogel, waiting for the guests who want to go home. He found Viola. He has worshipped her since the first time he heard her sing."
+        },
+        {
+          "name": "Jo Hartwig",
+          "role": "Racing driver",
+          "text": "Jo races at the Avus and loves to talk about it. At half past eleven he proposed to Viola at the table, and she laughed in front of everyone. He is a regular at Konrad's table."
+        },
+        {
+          "name": "Bruno Kessel",
+          "role": "Bandleader of the Eisvogel",
+          "text": "Bruno leads the jazz band of the Eisvogel and wrote most of the songs that made Viola famous. He has loved her for years. Tonight at eleven she turned him away in her dressing room."
+        },
+        {
+          "name": "Minna Kowalski",
+          "role": "Cloakroom attendant of the Eisvogel",
+          "text": "Minna runs the cloakroom in the foyer and knows every coat in the house. She handed Viola her coat at ten past twelve, as she does every year."
+        },
+        {
+          "name": "Ella Liebig",
+          "role": "The proprietor's daughter, at the switchboard for the table phones",
+          "text": "Ella has worked the switchboard for the table phones since the fall, connecting table to table. She is Konrad's only child. Tonight Viola said to her: \"Tomorrow your father finds out.\""
+        },
+        {
+          "name": "Lotte Marquardt",
+          "role": "Second singer of the Eisvogel",
+          "text": "Lotte has sung at the Eisvogel since the first winter and always wears green. Two years ago Viola took the midnight song away from her. Today Viola made fun of her dress in front of everyone."
+        },
+        {
+          "name": "August Mertens",
+          "role": "Doorman of the Eisvogel",
+          "text": "August has stood at the door of the Eisvogel since it opened. Every year at ten past twelve he opens the door for Viola, and every year she is back at five before half past twelve. Not tonight."
+        },
+        {
+          "name": "Lieschen Rott",
+          "role": "Flower Seller",
+          "text": "Lieschen has sold roses at the tables of the Eisvogel since the house opened. Tonight, for the third time, she brings Viola the white rose on stage at midnight."
+        },
+        {
+          "name": "Hede Sommer",
+          "role": "Bookkeeper of the Eisvogel",
+          "text": "Hede has kept the Eisvogel's books for three years and knows what everyone in the house earns. For a year now she has been Viola's closest friend. At the table she always sits next to her."
+        }
+      ]
+    },
+    "de": {
+      "title": "Eine Rose für die Spree",
+      "genre": "Historisch",
+      "setting": "Silvester 1925 in einem Berliner Ballhaus",
+      "path": "/krimis/eine-rose-fuer-die-spree"
+    }
+  },
+  {
+    "id": "death-at-studio-7",
+    "players": "6–8",
+    "hours": 3,
+    "difficulty": "medium",
+    "price": 8.99,
+    "image": "assets/img/krimi/death-at-studio-7.jpg",
+    "moods": [
+      "glamorous"
+    ],
+    "occasions": [
+      "new-years-eve",
+      "birthday",
+      "team-event"
+    ],
+    "menu": {
+      "starter": "strawberry-passion-fruit-smoothie",
+      "main": "creamy-one-pan-salmon-pasta",
+      "dessert": "strawberry-sorbet"
+    },
+    "recipes": [
+      "strawberry-passion-fruit-smoothie",
+      "strawberry-sorbet",
+      "coconut-mango-sorbet",
+      "pineapple-sorbet"
+    ],
+    "en": {
+      "title": "Death at Studio 7",
+      "genre": "Historical",
+      "setting": "Hollywood, 1934",
+      "path": "/en/mysteries/death-at-studio-7",
+      "teaser": "Hollywood, November 1934: during a night shoot at Studio 7 the star is missing, and soon after the producer lies dead in his office above the stage. Until midnight you sit in the commissary with everyone who could have done it.",
+      "roles": [
+        {
+          "name": "Frankie Dolan",
+          "role": "Unit Production Manager",
+          "text": "For twelve years Frankie has held every shooting schedule at Bellcrest Pictures together: extras, coffee, and nerves. Tonight Frankie runs the shoot on Studio 7 and now this gathering in the commissary as well."
+        },
+        {
+          "name": "Vivian Ashby",
+          "role": "Leading lady",
+          "text": "Vivian is the new star of Bellcrest: three pictures, three hits. In “Fog over Macau” she plays the singer Lily Shaw. Tomorrow her engagement to the producer Harold J. Sterling is due to appear in the papers."
+        },
+        {
+          "name": "Danny Cole",
+          "role": "Double and stand-in for Grant Maddox",
+          "text": "Danny has Grant Maddox’s height, his walk and the back of his head – just not his face. For two years Danny has stood in the light for Grant while the lamps are set, and taken the jumps when things get dangerous."
+        },
+        {
+          "name": "Rosa Delgado",
+          "role": "Wardrobe mistress",
+          "text": "Rosa has sewn, mended and pressed in the wardrobe department at Bellcrest since the talkies came in. She knows every dress Vivian Ashby wears down to the last snap, and she hears more than anyone thinks."
+        },
+        {
+          "name": "Leopold Kastner",
+          "role": "Director",
+          "text": "Leopold Kastner made celebrated films in Berlin and has worked in Hollywood since 1933; “Fog over Macau” is his second picture for Bellcrest. He speaks softly, sees everything, and shoots every scene until it is right."
+        },
+        {
+          "name": "Eddie Malone",
+          "role": "Cameraman",
+          "text": "Eddie cranked silent pictures when Hollywood was still orange groves. No cameraman at the studio lights a face as beautifully as he does; the stars ask for him by name."
+        },
+        {
+          "name": "Lorraine Pike",
+          "role": "Gossip columnist",
+          "text": "Lorraine writes the column “Behind the Curtain” for a big Los Angeles newspaper. Whoever she praises gets cast; whoever she pans soon sells insurance. Tonight she is writing about Vivian Ashby."
+        },
+        {
+          "name": "Sam Whitaker",
+          "role": "Screenwriter",
+          "text": "Sam wrote “Fog over Macau” – every line, every shot, every last sentence in the rain. For weeks Sam has been working nights at the studio, because every scene Sterling doesn’t like has to be rewritten overnight."
+        }
+      ]
+    },
+    "de": {
+      "title": "Tod im Studio 7",
+      "genre": "Historisch",
+      "setting": "Hollywood im Jahr 1934",
+      "path": "/krimis/tod-im-studio-7"
+    }
+  },
+  {
     "id": "the-comet-vintage",
     "players": "8–12",
     "hours": 4,
@@ -56,6 +598,7 @@ var KRIMI_CASES = [
       "glamorous"
     ],
     "occasions": [
+      "office-christmas",
       "new-years-eve",
       "birthday",
       "team-event"
@@ -67,17 +610,15 @@ var KRIMI_CASES = [
     },
     "recipes": [
       "grape-sorbet",
-      "peach-sorbet",
       "baba-ganoush",
-      "creamy-roasted-red-pepper-tomato-pasta",
-      "creamy-onion-pasta"
+      "creamy-roasted-red-pepper-tomato-pasta"
     ],
     "en": {
       "title": "The Comet Vintage",
       "genre": "Country-house classic",
       "setting": "An old wine estate on the Moselle",
       "path": "/en/mysteries/the-comet-vintage",
-      "teaser": "At 10:30 p.m. Konrad von Altenbrunn means to open the last bottle of Comet Wine – at 10:19 he lies dead in the fermentation cellar. A rockslide has cut off the estate, and nobody leaves until morning.",
+      "teaser": "At half past ten, the last bottle of Comet Wine from 1811 is to be opened. Shortly before, the lord of the estate is found dead in his fermentation cellar. An accident, the kind that happens every autumn, or did someone at the table lend a hand?",
       "roles": [
         {
           "name": "Henrike von Altenbrunn",
@@ -149,110 +690,6 @@ var KRIMI_CASES = [
     }
   },
   {
-    "id": "the-last-sleigh-ride",
-    "players": "6–10",
-    "hours": 3,
-    "difficulty": "tricky",
-    "price": 8.99,
-    "image": "assets/img/krimi/the-last-sleigh-ride.jpg",
-    "moods": [
-      "cosy"
-    ],
-    "occasions": [
-      "christmas",
-      "birthday",
-      "team-event"
-    ],
-    "seasonal": [
-      11,
-      12
-    ],
-    "menu": {
-      "starter": "strawberry-smoothie",
-      "main": "cheesy-roasted-chicken-wrap",
-      "dessert": "fudgy-chocolate-raspberry-banana-bread"
-    },
-    "recipes": [
-      "strawberry-smoothie",
-      "cheesy-roasted-chicken-wrap",
-      "fudgy-chocolate-raspberry-banana-bread",
-      "thick-raspberry-chia-pudding",
-      "fluffy-cinnamon-rolls"
-    ],
-    "en": {
-      "title": "The Last Sleigh Ride",
-      "genre": "Fairytale",
-      "setting": "The Christmas village at the North Pole",
-      "path": "/en/mysteries/the-last-sleigh-ride",
-      "season": {
-        "eyebrow": "Hosting Christmas?",
-        "title": "Turn dinner into a murder mystery",
-        "short": "Make it a murder mystery",
-        "button": "See the Christmas case",
-        "gift": "Instant download – perfect last-minute gift"
-      },
-      "teaser": "Christmas Eve at the North Pole: just before the midnight flight, Santa is found in his armchair in the map room, as if asleep – and he never wakes up. By the oldest law of the village, no sleigh flies while a wrong goes unanswered.",
-      "roles": [
-        {
-          "name": "Margaret Claus",
-          "role": "Santa’s wife, mistress of the house",
-          "text": "Margaret runs Santa’s house, tends the Christmas roses in the winter garden and cooks salves and drops for people and animals in her herb room. In the village everyone calls her Mother Claus. Tonight she is hosting the Christmas Eve feast."
-        },
-        {
-          "name": "Brunhild Anvil",
-          "role": "sleigh smith",
-          "text": "Brunhild has reshod Santa’s sleigh three times already and riveted every harness in the stable with her own hands. Tonight she is helping with the loading in the workshop."
-        },
-        {
-          "name": "Ambrosius Quill",
-          "role": "Keeper of the List, archivist",
-          "text": "Ambrosius keeps the Great Book, which records who was nice and who was not, and makes the fair copy in stardust ink. Together with the reindeer master he carries one of the two keys to the Star Room."
-        },
-        {
-          "name": "Tannwig Nimble",
-          "role": "head elf, master of the toy workshop",
-          "text": "Tannwig runs the workshop and knows when every single toy was built and for whom. Tonight the sleigh gets loaded, and Tannwig counts every parcel twice."
-        },
-        {
-          "name": "Jule Bellchime",
-          "role": "bell-ringer and keeper of the seal",
-          "text": "Jule rings the village bells and every year seals the finished List with green fir wax. No sleigh takes off without Jule’s midnight bells, and wherever Jule goes, the brass bells on the jacket hem jingle along."
-        },
-        {
-          "name": "Sigrun Hornlund",
-          "role": "reindeer master",
-          "text": "Sigrun grew up in the reindeer stable and knows every animal by name, above all the old lead stag Northstar. Tonight she harnesses the reindeer to the sleigh, and whoever gets in her way hears about it."
-        },
-        {
-          "name": "Ruprecht Rimefrost",
-          "role": "Knecht Ruprecht, Santa’s companion",
-          "text": "Ruprecht came to the village from the south twenty years ago and rides with Santa every year, carrying the sack and the switch. He speaks little and chops wood when something is weighing on him."
-        },
-        {
-          "name": "Flocke Silversnow",
-          "role": "post elf, brings the wish letters",
-          "text": "Flocke fetches the world’s wish letters from the Northern Lights Post Office and sorts them for the archive. Letters arrive until the last minute, and Flocke carries each one into the house."
-        },
-        {
-          "name": "Ilvi Starwatch",
-          "role": "star reader, navigation",
-          "text": "Ilvi reads from the stars and the northern lights which way the sleigh must go, and gives every course exact to the quarter point. Tonight Ilvi is watching the sky through the glass roof of the winter garden."
-        },
-        {
-          "name": "Krümel Sugarglaze",
-          "role": "head kitchen elf, gingerbread bakery",
-          "text": "Krümel bakes the village’s gingerbread and every year cooks the cocoa the Old Man drinks before the flight. Without Krümel’s kitchen there would be no feast, and Krümel likes hearing that."
-        }
-      ]
-    },
-    "de": {
-      "title": "Die letzte Bescherung",
-      "genre": "Märchenhaft",
-      "setting": "Im Weihnachtsdorf am Nordpol",
-      "path": "/krimis/die-letzte-bescherung"
-    }
-  },
-  {
     "id": "the-last-night-at-fjell",
     "players": "5–6",
     "hours": 3,
@@ -274,15 +711,14 @@ var KRIMI_CASES = [
     "recipes": [
       "creamy-one-pan-salmon-pasta",
       "blueberry-sorbet",
-      "thick-blueberry-chia-pudding",
-      "steak-loaded-sweet-potato"
+      "thick-blueberry-chia-pudding"
     ],
     "en": {
       "title": "The Last Night at Fjell",
       "genre": "Historical",
       "setting": "A Norwegian mountain hotel, 1928",
       "path": "/en/mysteries/the-last-night-at-fjell",
-      "teaser": "A snowstorm, a dead telegraph line and the last evening of Hotel Fjell, 1928. At 10:05 p.m. Consul Halvard Mørk, who has just sold the hotel, is found dead at his desk in the tower room.",
+      "teaser": "February 1928: a snowstorm has cut the Fjell mountain hotel off from the world. On the last evening before the hotel closes, its owner lies dead in his tower room. Until the snowplow train arrives, you sit by the fireplace with everyone who could have done it.",
       "roles": [
         {
           "name": "Margit Haugen",
@@ -291,27 +727,27 @@ var KRIMI_CASES = [
         },
         {
           "name": "Eirik Brekke",
-          "role": "the hotel's mountain guide and ski instructor",
+          "role": "The hotel's mountain guide and ski instructor",
           "text": "For eight winters Eirik has led the guests through the high mountains and kept charge of the ski room. He says little, and in any weather he can tell when it is about to turn."
         },
         {
           "name": "Liv Mørk",
-          "role": "the Consul's daughter",
+          "role": "The Consul's daughter",
           "text": "Liv grew up in the hotel and has kept house for her father since her mother died. She learned of the hotel's sale from the newspaper."
         },
         {
           "name": "Doctor S. Aas",
-          "role": "a doctor from Bergen, regular guest",
+          "role": "A doctor from Bergen, regular guest",
           "text": "Doctor Aas has a practice in Bergen and has come to Fjell for two weeks every winter for many years, always staying in Room 7. In the house Aas is thought of as quiet, helpful and a good listener."
         },
         {
           "name": "Jo Vik",
-          "role": "takes photographs for an illustrated magazine from Oslo",
+          "role": "Takes photographs for an illustrated magazine from Oslo",
           "text": "Jo Vik is here to photograph the hotel's last evening for an illustrated magazine and has set up a darkroom in the old linen room. It is Jo's first time at Fjell, and Jo looks at everything very closely."
         },
         {
           "name": "Nils Ødegaard",
-          "role": "stationmaster of the Fjell railway stop",
+          "role": "Stationmaster of the Fjell railway stop",
           "text": "For twenty years Nils has kept the little stop below the hotel, with its telegraph and its signal lamps. He likes to tell how things used to be on the line. Tonight the storm has left him stranded at the hotel."
         }
       ]
@@ -321,6 +757,87 @@ var KRIMI_CASES = [
       "genre": "Historisch",
       "setting": "Ein norwegisches Berghotel, 1928",
       "path": "/krimis/die-letzte-nacht-in-fjell"
+    }
+  },
+  {
+    "id": "murder-before-hibernation",
+    "players": "6–8",
+    "hours": 3,
+    "difficulty": "medium",
+    "price": 8.99,
+    "image": "assets/img/krimi/murder-before-hibernation.jpg",
+    "moods": [
+      "cosy"
+    ],
+    "occasions": [
+      "birthday"
+    ],
+    "menu": {
+      "starter": "granola-berry-smoothie-bowl",
+      "main": "creamy-roasted-red-pepper-tomato-pasta",
+      "dessert": "chocolate-banana-ice-cream"
+    },
+    "recipes": [
+      "granola-berry-smoothie-bowl",
+      "chocolate-banana-ice-cream",
+      "thick-mango-chia-pudding",
+      "crunchy-chocolate-nut-granola",
+      "blueberry-chocolate-banana-ice-cream"
+    ],
+    "en": {
+      "title": "Murder Before Hibernation",
+      "genre": "Fairytale",
+      "setting": "An autumn forest of talking animals",
+      "path": "/en/mysteries/murder-before-hibernation",
+      "teaser": "Bruno Bear invites the forest to a farewell supper in his den before he lies down for hibernation. By dessert one guest is missing, and hoarfrost lies along the brook. You work out together which animal at the table knows more than it says.",
+      "roles": [
+        {
+          "name": "Bruno Bear",
+          "role": "The host, Elder of the Forest",
+          "text": "Bruno is the Elder of the Forest and gives the farewell supper in his den, “The Honey Paw,” before he lies down for hibernation. He has been yawning since the afternoon and still refuses to give up keeping an eye on things. At the end of the evening he means to decide whether Kuno may spend the winter with him."
+        },
+        {
+          "name": "Frieda Fox",
+          "role": "The forest police officer",
+          "text": "Frieda is the forest police officer: cap, duty book, sharp nose. She settles disputes over hiding places and writes up every predator kill. Since summer she has seemed tired and buttoned-up."
+        },
+        {
+          "name": "Dieter Badger",
+          "role": "The digger of the forest",
+          "text": "Dieter digs the tunnels, cellars and pits for the whole forest and smells more underground than others do above it. He says little and looks forward to his long winter rest. His burrow lies down on the Brook Path."
+        },
+        {
+          "name": "Hanna Magpie",
+          "role": "The messenger, collector of shiny things",
+          "text": "Hanna flies messages all through the forest, which is why she always knows first what's going on. Whatever glints draws her in; she can't help it and has stopped apologizing for it."
+        },
+        {
+          "name": "Egon Squirrel",
+          "role": "Widower, father of two young ones, Jutta's neighbor",
+          "text": "Egon lives in the drafty upper hollow of the Old Oak, right above Jutta, with whom he has been feuding for ten years. In spring the hawk took his wife; since then he has been raising two young ones alone. He is forgetful, and the forest laughs about it."
+        },
+        {
+          "name": "Kuno Cuckoo",
+          "role": "The migratory bird who stayed behind",
+          "text": "Kuno missed the flight south in August and has been round, charming and the best storyteller in the forest ever since. He turns every little thing into an adventure and pecks from every plate within reach. Today he urgently needs winter quarters."
+        },
+        {
+          "name": "Mika Deer",
+          "role": "The runner of the forest",
+          "text": "Mika is the fastest in the forest and the jumpiest: she barks at every crack, and afterward she apologizes for it. She carries the messages other animals are too slow for, and she has a soft heart for everyone who can't cope."
+        },
+        {
+          "name": "Maria Mouse",
+          "role": "The herbalist and baker",
+          "text": "Maria knows every herb in the forest, binds wounds, and bakes for Bruno's feasts, tonight the honey cake. She is small and quick and never forgets who owes her something."
+        }
+      ]
+    },
+    "de": {
+      "title": "Mord vor dem Winterschlaf",
+      "genre": "Märchenhaft",
+      "setting": "Der herbstliche Tierwald",
+      "path": "/krimis/mord-vor-dem-winterschlaf"
     }
   },
   {
@@ -354,7 +871,7 @@ var KRIMI_CASES = [
       "genre": "Sci-fi",
       "setting": "A Mars station in 2152",
       "path": "/en/mysteries/radio-silence-on-ares",
-      "teaser": "Mars, 2152: a storm has sealed the main airlock and cut all contact with Earth. At 10:07 p.m. Commander Marit Halvorsen is found dead in the observation dome – and there are no police up here.",
+      "teaser": "For three days a dust storm has been raging over Ares Station on Mars, and the antenna is down. After dinner the commander lies dead in the observation dome. Until the radio window opens in the morning, the crew has to solve the case on its own.",
       "roles": [
         {
           "name": "Kim Varga",
@@ -406,158 +923,6 @@ var KRIMI_CASES = [
     }
   },
   {
-    "id": "witching-hour-at-ravenmoor",
-    "players": "6–7",
-    "hours": 3,
-    "difficulty": "medium",
-    "price": 8.99,
-    "image": "assets/img/krimi/witching-hour-at-ravenmoor.jpg",
-    "moods": [
-      "spooky"
-    ],
-    "occasions": [
-      "halloween"
-    ],
-    "menu": {
-      "starter": "",
-      "main": "creamy-sucuk-carbonara",
-      "dessert": "healthy-raspberry-chocolate-nice-cream"
-    },
-    "recipes": [
-      "creamy-sucuk-carbonara",
-      "healthy-raspberry-chocolate-nice-cream",
-      "creamy-hokkaido-pumpkin-pasta",
-      "mango-choc-sorbet"
-    ],
-    "en": {
-      "title": "Witching Hour at Ravenmoor",
-      "genre": "Historical",
-      "setting": "A haunted castle, Halloween 1986",
-      "path": "/en/mysteries/witching-hour-at-ravenmoor",
-      "teaser": "Halloween 1986, live from Scotland's most haunted castle: in the middle of the broadcast, horror-show host Desmond Crane is found dead. The storm has flooded the only bridge to the mainland.",
-      "roles": [
-        {
-          "name": "Morgan Ravenmoor",
-          "role": "Lord/Lady of Ravenmoor Castle, host of the ball",
-          "text": "Morgan Ravenmoor is the last member of a family that has lived at Ravenmoor Castle for seven centuries. Tonight Morgan hosts the great ball, exactly two hundred years to the day after the fall of the Grey Lady, and all of Great Britain is meant to watch on television."
-        },
-        {
-          "name": "Jamie Blackwood",
-          "role": "Camera Operator for the show",
-          "text": "Jamie Blackwood is the camera for \"Witching Hour\" — twenty years old, on the team since 1985, and quicker with a cable than most are with a match. Jamie prefers to see the world through the viewfinder."
-        },
-        {
-          "name": "Father Callum Doyle",
-          "role": "The village's Catholic priest",
-          "text": "Father Callum Doyle has been the priest in the village below Ravenmoor for two years. Desmond Crane invited him to bless the Tower Room before the broadcast, and Father Doyle came because he felt someone here ought to watch over the souls."
-        },
-        {
-          "name": "Robin Hale",
-          "role": "Producer, \"Witching Hour with Desmond Crane\"",
-          "text": "Robin Hale has produced \"Witching Hour\" since 1984 — the show that brings half of Britain to the television on Friday nights. Without Robin, there is no broadcast schedule, no budget, and no coffee in the Broadcast Van."
-        },
-        {
-          "name": "Sam Kincaid",
-          "role": "Bestselling Horror Author, Guest of Honor",
-          "text": "Sam Kincaid has conquered the bestseller lists with three horror novels and has been called, for years now, the darkest voice in British literature by the press. Morgan invited Sam to Ravenmoor as the guest of honor — for the press, and for the atmosphere of the evening."
-        },
-        {
-          "name": "Dr. Evelyn Shaw",
-          "role": "Parapsychologist, scientific advisor to the show",
-          "text": "Dr. Evelyn Shaw measures what others only feel: cold spots, humidity, electromagnetic fields. For the past year she has been the scientific advisor to \"Witching Hour,\" and tonight she has set up her equipment at the most famous haunted site in Scotland. She doesn't trust feelings. She trusts logs."
-        },
-        {
-          "name": "Madame Lucinda Vane",
-          "role": "Medium and Spiritist",
-          "text": "Madame Lucinda Vane has spoken to the dead for thirty years, or so her calling card says. She has been a guest at Ravenmoor for three weeks now, brought in to calm the Grey Lady, and tonight she means to show everyone what she can do."
-        }
-      ]
-    },
-    "de": {
-      "title": "Geisterstunde auf Ravenmoor",
-      "genre": "Historisch",
-      "setting": "Ein Spukschloss, Halloween 1986",
-      "path": "/krimis/geisterstunde-auf-ravenmoor"
-    }
-  },
-  {
-    "id": "murder-before-hibernation",
-    "players": "5–7",
-    "hours": 3,
-    "difficulty": "medium",
-    "price": 8.99,
-    "image": "assets/img/krimi/murder-before-hibernation.jpg",
-    "moods": [
-      "cosy"
-    ],
-    "occasions": [
-      "birthday",
-      "halloween"
-    ],
-    "menu": {
-      "starter": "granola-berry-smoothie-bowl",
-      "main": "creamy-roasted-red-pepper-tomato-pasta",
-      "dessert": "chocolate-banana-ice-cream"
-    },
-    "recipes": [
-      "granola-berry-smoothie-bowl",
-      "chocolate-banana-ice-cream",
-      "thick-mango-chia-pudding",
-      "crunchy-chocolate-nut-granola",
-      "blueberry-chocolate-banana-ice-cream"
-    ],
-    "en": {
-      "title": "Murder Before Hibernation",
-      "genre": "Fairytale",
-      "setting": "An autumn forest of talking animals",
-      "path": "/en/mysteries/murder-before-hibernation",
-      "teaser": "Bruno Bear's farewell supper before hibernation: honey wine, mushroom wreaths and a table full of talking forest animals – almost all of them with something to hide. Soon after the toast the mood is gone, and nobody can leave the forest before dawn.",
-      "roles": [
-        {
-          "name": "Bruno Bear",
-          "role": "Elder of the Forest, honey brewer and host of the Honeypaw",
-          "text": "Bruno is big, good-natured and tired by nature; for weeks he has been longing for his hibernation. His honey wine is famous all over the forest, his memory in autumn is not."
-        },
-        {
-          "name": "Mika Roe",
-          "role": "Forest Courier",
-          "text": "Mika carries the mail through the whole forest and knows every path and every sender. Mika is faster on the runs than in conversation, but not by much, and flinches at every crack in the underbrush."
-        },
-        {
-          "name": "Frieda Fox",
-          "role": "Tracker and honorary Forest Police Officer",
-          "text": "Frieda reads tracks the way other people read the newspaper. Because she is a fox, she is the first to be suspected of every misdeed in the forest, and she takes it with dry humor."
-        },
-        {
-          "name": "Hanna Magpie",
-          "role": "Curio dealer and collector (anything that glitters)",
-          "text": "Hanna deals in anything that glitters, rattles or ended up in the two-legs' trash. She talks fast, flatters freely and has a story for every piece, usually a better one than the piece deserves."
-        },
-        {
-          "name": "Dieter Badger",
-          "role": "Master Builder of Earthworks and Tunnels",
-          "text": "Dieter digs tunnels that hold, and hates shoddy work wherever he finds it. He rarely says more than he has to, and what he says can usually be measured."
-        },
-        {
-          "name": "Egon Squirrel",
-          "role": "Master of the Stores of the Community Granary",
-          "text": "Egon keeps the books on the whole forest's winter supplies and knows at any hour how many acorns are lying where. He talks fast, counts constantly, and is convinced that without him winter wouldn't even take place."
-        },
-        {
-          "name": "Maria Mouse",
-          "role": "Herb gatherer and tea supplier",
-          "text": "Maria knows every herb in the forest and supplies her tea to half the neighborhood. She is small, quiet and polite, and when something goes missing in the forest, everyone looks at her first."
-        }
-      ]
-    },
-    "de": {
-      "title": "Mord vor dem Winterschlaf",
-      "genre": "Märchenhaft",
-      "setting": "Der herbstliche Tierwald",
-      "path": "/krimis/mord-vor-dem-winterschlaf"
-    }
-  },
-  {
     "id": "closing-bell-on-the-24th-floor",
     "players": "6–7",
     "hours": 3,
@@ -588,7 +953,7 @@ var KRIMI_CASES = [
       "genre": "Modern / Business",
       "setting": "The executive floor of a corporation",
       "path": "/en/mysteries/closing-bell-on-the-24th-floor",
-      "teaser": "The night before the annual results, eight people are still at work on the 24th floor of Vandrell Tower. At 10:15 p.m. CEO Dr. Konrad Rehberg sits dead in his office – and since 8 p.m. the elevators only go up with an access card.",
+      "teaser": "On the eve of the annual results press conference, the CEO of the Vandrell Group sits dead at his desk on the 24th floor. For hours, no one has reached the floor without an access card. You'll work out who did it at the table.",
       "roles": [
         {
           "name": "Robin Castell",
@@ -635,86 +1000,78 @@ var KRIMI_CASES = [
     }
   },
   {
-    "id": "death-at-studio-7",
-    "players": "6–8",
+    "id": "witching-hour-at-ravenmoor",
+    "players": "6–7",
     "hours": 3,
     "difficulty": "medium",
     "price": 8.99,
-    "image": "assets/img/krimi/death-at-studio-7.jpg",
+    "image": "assets/img/krimi/witching-hour-at-ravenmoor.jpg",
     "moods": [
-      "glamorous"
+      "spooky"
     ],
     "occasions": [
-      "new-years-eve",
-      "birthday",
-      "team-event"
+      "halloween"
     ],
     "menu": {
-      "starter": "strawberry-passion-fruit-smoothie",
-      "main": "creamy-one-pan-salmon-pasta",
-      "dessert": "strawberry-sorbet"
+      "starter": "",
+      "main": "creamy-sucuk-carbonara",
+      "dessert": "healthy-raspberry-chocolate-nice-cream"
     },
     "recipes": [
-      "strawberry-passion-fruit-smoothie",
-      "strawberry-sorbet",
-      "coconut-mango-sorbet",
-      "pineapple-sorbet",
-      "creamy-baked-salmon-spinach-pasta"
+      "creamy-sucuk-carbonara",
+      "healthy-raspberry-chocolate-nice-cream",
+      "creamy-hokkaido-pumpkin-pasta",
+      "mango-choc-sorbet"
     ],
     "en": {
-      "title": "Death at Studio 7",
+      "title": "Witching Hour at Ravenmoor",
       "genre": "Historical",
-      "setting": "Hollywood, 1934",
-      "path": "/en/mysteries/death-at-studio-7",
-      "teaser": "Hollywood, 1934: the night shoot for “Fog over Macau” is under way, but the leading man has vanished. At 10:00 p.m. producer Harold J. Sterling is found dead in his office, and studio security seals off the lot.",
+      "setting": "A haunted castle, Halloween 1986",
+      "path": "/en/mysteries/witching-hour-at-ravenmoor",
+      "teaser": "On Halloween night 1986, the horror show Witching Hour is broadcasting live from Ravenmoor Castle when its host is found dead in the middle of the broadcast. The storm has flooded the only bridge to the mainland — no one can leave the castle anymore. Which of you seven did it?",
       "roles": [
         {
-          "name": "Frankie Dolan",
-          "role": "Unit Production Manager",
-          "text": "For twelve years Frankie has held every shooting schedule at Bellcrest Pictures together: extras, coffee, and nerves. Tonight Frankie runs the shoot on Studio 7 and now this gathering in the commissary as well."
+          "name": "Morgan Ravenmoor",
+          "role": "Lord/Lady of Ravenmoor Castle, host of the ball",
+          "text": "Morgan Ravenmoor is the last member of a family that has lived at Ravenmoor Castle for seven centuries. Tonight Morgan hosts the great ball, exactly two hundred years to the day after the fall of the Grey Lady, and all of Great Britain is meant to watch on television."
         },
         {
-          "name": "Vivian Ashby",
-          "role": "Leading lady",
-          "text": "Vivian is the new star of Bellcrest: three pictures, three hits. In “Fog over Macau” she plays the singer Lily Shaw. Tomorrow her engagement to the producer Harold J. Sterling is due to appear in the papers."
+          "name": "Jamie Blackwood",
+          "role": "Camera Operator for the show",
+          "text": "Jamie Blackwood is the camera for \"Witching Hour\" — twenty years old, on the team since 1985, and quicker with a cable than most are with a match. Jamie prefers to see the world through the viewfinder."
         },
         {
-          "name": "Danny Cole",
-          "role": "Double and stand-in for Grant Maddox",
-          "text": "Danny has Grant Maddox’s height, his walk and the back of his head – just not his face. For two years Danny has stood in the light for Grant while the lamps are set, and taken the jumps when things get dangerous."
+          "name": "Father Callum Doyle",
+          "role": "The village's Catholic priest",
+          "text": "Father Callum Doyle has been the priest in the village below Ravenmoor for two years. Desmond Crane invited him to bless the Tower Room before the broadcast, and Father Doyle came because he felt someone here ought to watch over the souls."
         },
         {
-          "name": "Rosa Delgado",
-          "role": "wardrobe mistress",
-          "text": "Rosa has sewn, mended and pressed in the wardrobe department at Bellcrest since the talkies came in. She knows every dress Vivian Ashby wears down to the last snap, and she hears more than anyone thinks."
+          "name": "Robin Hale",
+          "role": "Producer, \"Witching Hour with Desmond Crane\"",
+          "text": "Robin Hale has produced \"Witching Hour\" since 1984 — the show that brings half of Britain to the television on Friday nights. Without Robin, there is no broadcast schedule, no budget, and no coffee in the Broadcast Van."
         },
         {
-          "name": "Leopold Kastner",
-          "role": "Director",
-          "text": "Leopold Kastner made celebrated films in Berlin and has worked in Hollywood since 1933; “Fog over Macau” is his second picture for Bellcrest. He speaks softly, sees everything, and shoots every scene until it is right."
+          "name": "Sam Kincaid",
+          "role": "Bestselling Horror Author, Guest of Honor",
+          "text": "Sam Kincaid has conquered the bestseller lists with three horror novels and has been called, for years now, the darkest voice in British literature by the press. Morgan invited Sam to Ravenmoor as the guest of honor — for the press, and for the atmosphere of the evening."
         },
         {
-          "name": "Eddie Malone",
-          "role": "Cameraman",
-          "text": "Eddie cranked silent pictures when Hollywood was still orange groves. No cameraman at the studio lights a face as beautifully as he does; the stars ask for him by name."
+          "name": "Dr. Evelyn Shaw",
+          "role": "Parapsychologist, scientific advisor to the show",
+          "text": "Dr. Evelyn Shaw measures what others only feel: cold spots, humidity, electromagnetic fields. For the past year she has been the scientific advisor to \"Witching Hour,\" and tonight she has set up her equipment at the most famous haunted site in Scotland. She doesn't trust feelings. She trusts logs."
         },
         {
-          "name": "Lorraine Pike",
-          "role": "Gossip columnist",
-          "text": "Lorraine writes the column “Behind the Curtain” for a big Los Angeles newspaper. Whoever she praises gets cast; whoever she pans soon sells insurance. Tonight she is writing about Vivian Ashby."
-        },
-        {
-          "name": "Sam Whitaker",
-          "role": "Screenwriter",
-          "text": "Sam wrote “Fog over Macau” – every line, every shot, every last sentence in the rain. For weeks Sam has been working nights at the studio, because every scene Sterling doesn’t like has to be rewritten overnight."
+          "name": "Madame Lucinda Vane",
+          "role": "Medium and Spiritist",
+          "text": "Madame Lucinda Vane has spoken to the dead for thirty years, or so her calling card says. She has been a guest at Ravenmoor for three weeks now, brought in to calm the Grey Lady, and tonight she means to show everyone what she can do."
         }
       ]
     },
     "de": {
-      "title": "Tod im Studio 7",
+      "title": "Geisterstunde auf Ravenmoor",
       "genre": "Historisch",
-      "setting": "Hollywood im Jahr 1934",
-      "path": "/krimis/tod-im-studio-7"
+      "setting": "Ein Spukschloss, Halloween 1986",
+      "path": "/krimis/geisterstunde-auf-ravenmoor"
     }
   },
   {
@@ -738,75 +1095,147 @@ var KRIMI_CASES = [
     },
     "recipes": [
       "avocado-ice-cream",
-      "mango-raspberry-sorbet",
       "strawberry-pineapple-sorbet",
-      "yellow-watermelon-sorbet",
-      "creamy-broccoli-salmon-pasta"
+      "yellow-watermelon-sorbet"
     ],
     "en": {
       "title": "The Night of the Waxworks",
-      "genre": "Modern / Business",
+      "genre": "Historical",
       "setting": "A Halloween case in a hotel full of wax figures",
       "path": "/en/mysteries/the-night-of-the-waxworks",
-      "teaser": "Halloween at Hotel Marrow, a house full of historic wax figures: at midnight the owner means to announce what will become of it. Shortly before, he sits dead on the throne chair in the gallery – and the storm surge keeps the police away.",
+      "teaser": "Halloween at Hotel Marrow, an old waxworks museum on the harbor of Nebelstein: at midnight the master of the house will announce who gets the place. Then he is found on his throne chair among his own figures, dead. A storm surge has closed the coastal road – and one of you knows more.",
       "roles": [
         {
           "name": "Marlene Vogt",
-          "role": "hotel manager",
+          "role": "Hotel manager",
           "text": "Marlene has run Hotel Marrow for eleven years and knows every key, every invoice and every rumor in the house. Punctual to the point of pain, Marlene looks at the clock more often than at the guests tonight."
         },
         {
           "name": "Tilda Ahlers",
-          "role": "actor in the Chamber of Horrors",
+          "role": "Actor in the Chamber of Horrors",
           "text": "Tilda plays the ghost of the Poisoner in the basement of Hotel Marrow and leads the guests through the Chamber of Horrors. In the séance, Tilda gives the spirit voice behind the fireplace curtain, and nobody except Marlene and Mirabel knows about it."
         },
         {
           "name": "Mirabel Dorn",
-          "role": "medium hired for the séance",
+          "role": "Medium hired for the séance",
           "text": "Mirabel Dorn has led spirit invocations for thirty years and tonight sits with her tarot table in the corner of the salon. She likes to talk about the “house that listens,” whispers, and reads meaning into every sign."
         },
         {
           "name": "Dr. Benedikt Falk",
-          "role": "family doctor and regular guest",
+          "role": "Family doctor and regular guest",
           "text": "Dr. Falk is Cornelius Marrow’s oldest friend, practices in Nebelstein, and smokes the same pipe mixture as his friend on every occasion. He considers séances hocus-pocus and would rather drink his cognac."
         },
         {
           "name": "Viktor Halden",
-          "role": "investor",
+          "role": "Investor",
           "text": "Viktor Halden buys hotels with a history and sells them as an experience. He has bid €14 million for Hotel Marrow and negotiates at every opportunity, even over the canapés."
         },
         {
           "name": "Ines Hartung",
-          "role": "appraiser for the auction house Kessler & Rohde",
+          "role": "Appraiser for the auction house Kessler & Rohde",
           "text": "Ines authenticates historic wax figures for the auction house Kessler & Rohde, and at Hotel Marrow she is to assess the collection ahead of its sale. She likes to explain how to tell real wax, and lets no wrong word about it stand."
         },
         {
           "name": "Leopold Marrow",
-          "role": "head bartender",
+          "role": "Head bartender",
           "text": "Leopold has run the salon bar for fifteen years and knows every guest’s favorite drink. As the owner’s only son, he knows his father is deciding the future of the house tonight."
         },
         {
           "name": "Greta Nolte",
-          "role": "blogger, “Nebelstein After Midnight”",
+          "role": "Blogger, “Nebelstein After Midnight”",
           "text": "Greta writes about haunted places and ghost houses, and she invited herself to the gala as a press guest. Her phone is always raised, and no shiver goes unphotographed."
         },
         {
           "name": "Fenna Ostermann",
-          "role": "conservator of the wax figures",
+          "role": "Conservator of the wax figures",
           "text": "Fenna has restored the figures of Hotel Marrow for nine years and lives under the roof. She talks about the wax figures as if they were people, wears the studio key on her belt, and steers clear of every argument."
         },
         {
           "name": "Oskar Pfeiffer",
-          "role": "night porter",
+          "role": "Night porter",
           "text": "Oskar has sat in the porter’s lodge of Hotel Marrow for forty years and logs every call, every guest and every key. He knows the house better than the master of the house does, and he rarely says more than he is asked."
         }
       ]
     },
     "de": {
       "title": "Das Wachsfigurenhotel",
-      "genre": "Modern / Business",
+      "genre": "Historisch",
       "setting": "Halloween in einem Hotel voller Wachsfiguren",
       "path": "/krimis/das-wachsfigurenhotel"
+    }
+  },
+  {
+    "id": "the-last-waltz",
+    "players": "6–7",
+    "hours": 3,
+    "difficulty": "medium",
+    "price": 8.99,
+    "image": "assets/img/krimi/the-last-waltz.jpg",
+    "moods": [
+      "glamorous"
+    ],
+    "occasions": [
+      "birthday",
+      "halloween"
+    ],
+    "menu": {
+      "starter": "strawberry-smoothie",
+      "main": "creamy-broccoli-salmon-pasta",
+      "dessert": "peach-sorbet"
+    },
+    "recipes": [
+      "creamy-broccoli-salmon-pasta",
+      "peach-sorbet"
+    ],
+    "en": {
+      "title": "The Last Waltz",
+      "genre": "Modern / Business",
+      "setting": "A Franconian wedding night",
+      "path": "/en/mysteries/the-last-waltz",
+      "teaser": "Marco was only supposed to play the corpse on his wedding night. At midnight he doesn't get up, and a storm keeps everyone stuck in the country inn. You work out at the table who did it.",
+      "roles": [
+        {
+          "name": "Ingrid Haberland",
+          "role": "The bride, widow of a car dealer",
+          "text": "After thirty years at the dealership and three years as a widow, Ingrid has decided to be happy once more, and loudly. Today she married her dance teacher, and she won't let anyone spoil her mood, least of all her children."
+        },
+        {
+          "name": "Katrin Haberland",
+          "role": "Ingrid's daughter, manages a bank branch",
+          "text": "Katrin checks loans, people and wedding speeches with the same raised eyebrow. She considers her new stepfather, five years younger than she is, the worst deal her mother has ever made."
+        },
+        {
+          "name": "Tobias Haberland",
+          "role": "Ingrid's son, runs the family car dealership",
+          "text": "Tobias is Ingrid's son and has run Haberland Motors since his father died. He has been selling cars for twenty years, prices everything in euros and likes to say the total out loud, even at his mother's wedding to her dance teacher."
+        },
+        {
+          "name": "Svenja Kraus",
+          "role": "Marco's former partner, co-owner of Bellini Dance School",
+          "text": "Svenja danced with Marco for twelve years and taught Ingrid and him the wedding waltz. Since her knee stopped letting her compete, she teaches, and on stairs she is slow."
+        },
+        {
+          "name": "Ronny Pfeiffer",
+          "role": "The DJ, Marco’s helper in the game",
+          "text": "Ronny has been spinning records at Franconian weddings for thirty years and knows the request list before the family has written it. Tonight he also announces Marco’s surprise. He wears a sparkly sport coat, a headset around his neck, and the right song title for every occasion."
+        },
+        {
+          "name": "Harald “Harry” Pohl",
+          "role": "Neighbor, best friend of the late Heinz, Ingrid's wedding witness",
+          "text": "Harry has lived next door to the Haberlands for forty years, carried Heinz to his grave and drove Ingrid to city hall today. He likes to tell stories about the old days and remembers everything, including how many beers someone has had."
+        },
+        {
+          "name": "Rosi Wiesner",
+          "role": "Marco's mother",
+          "text": "Rosi is six years younger than the bride and makes sure everyone knows it. She raised Marco alone and thinks nobody is good enough for him, Ingrid included."
+        }
+      ]
+    },
+    "de": {
+      "title": "Der letzte Walzer",
+      "genre": "Modern / Business",
+      "setting": "Hochzeitsnacht in Franken",
+      "path": "/krimis/der-letzte-walzer"
     }
   }
 ];
@@ -840,13 +1269,14 @@ var KRIMI_LABELS = {
       },
       reset: "Reset"
     },
-    playerBuckets: [[5, 6], [7, 9], [10, 12]],
+    playerBuckets: [[5, 6], [7, 9], [10, 13]],
     seasonalBanner: function (title, occasion) {
       return { short: title + " · seasonal pick", long: title + " – the murder mystery for your " + occasion };
     },
     menuFor: "Cook for",
     occasions: {
       christmas: "Christmas party",
+      "office-christmas": "Office Christmas party",
       halloween: "Halloween party",
       "new-years-eve": "New Year's Eve",
       birthday: "Birthday",
@@ -894,13 +1324,14 @@ var KRIMI_LABELS = {
       },
       reset: "Zurücksetzen"
     },
-    playerBuckets: [[5, 6], [7, 9], [10, 12]],
+    playerBuckets: [[5, 6], [7, 9], [10, 13]],
     seasonalBanner: function (title, occasion) {
       return { short: title + " · passt zur Saison", long: title + " – der Krimi für deine " + occasion };
     },
     menuFor: "Menü für",
     occasions: {
       christmas: "Weihnachtsfeier",
+      "office-christmas": "Firmen-Weihnachtsfeier",
       halloween: "Halloween",
       "new-years-eve": "Silvester",
       birthday: "Geburtstag",

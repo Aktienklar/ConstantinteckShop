@@ -34,7 +34,7 @@ QUALITY = 78
 OG_FILE = os.path.join(DIR, "og-krimi-dinner.jpg")
 OG_SIZE = (1200, 630)
 # Links, Mitte (größer, vorn), rechts.
-OG_COVERS = ("witching-hour-at-ravenmoor", "the-last-sleigh-ride", "death-at-studio-7")
+OG_COVERS = ("the-silent-nutcracker", "silent-night-at-palais-ebenhoch", "a-rose-for-the-spree")
 OG_BACKGROUND = (59, 42, 32)  # --cocoa aus styles.css
 
 

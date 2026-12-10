@@ -58,7 +58,7 @@ LABELS = {
         "tricky": "Tricky: the decisive clues are well hidden – for groups who like a real puzzle.",
     },
     "occasions": {
-        "christmas": "Christmas party", "halloween": "Halloween party", "new-years-eve": "New Year's Eve",
+        "christmas": "Christmas party", "office-christmas": "Office Christmas party", "halloween": "Halloween party", "new-years-eve": "New Year's Eve",
         "birthday": "Birthday", "game-night": "Game night", "team-event": "Office party",
     },
     "courses": [("starter", "Starter"), ("main", "Main"), ("dessert", "Dessert")],
