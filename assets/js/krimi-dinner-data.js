@@ -68,7 +68,8 @@ var KRIMI_CASES = [
       "dessert": "fudgy-chocolate-raspberry-banana-bread"
     },
     "recipes": [
-      "creamy-baked-salmon-spinach-pasta"
+      "creamy-baked-salmon-spinach-pasta",
+      "creamy-salmon-lemon-pasta"
     ],
     "en": {
       "title": "Silent Night at Palais Ebenhoch",
